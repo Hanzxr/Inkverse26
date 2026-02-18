@@ -1,103 +1,80 @@
-*{
-	padding: 0;
-	margin: 0;
-	box-sizing: border-box;
-	font-family: 'Space Grotesk', sans-serif;
-	text-decoration: none;
-}
-:root{
-    --bodyBg:#303841;
-    --formBg:#343F4B;
-    --textColor:#fff;
-    --primaryColor:#0076A3;
-    --paraColor:#5e6c79;
-    --paraColor:#74828f;
-
+﻿* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
 }
 
-body{    
-    color: var(--textColor);
-    background: var(--bodyBg);
-    padding-bottom: 5em;
+.team {
+  width: min(1120px, 92%);
+  margin: 2rem auto 2.5rem;
 }
-/* dito yung section class*/
-.team{
-	position: relative;
-	width: 100%;
-	height: 100vh;
-	background: radial-gradient(#281c3e,#0f051d);
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	flex-direction: column;
-}
-.team-content{
-	width: 100%;
-	max-width: 1350px;
-	margin: 0 auto;
-	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(150px, auto));
-	align-items: center;
-	gap: 2rem;
-	text-align: center;
-	margin-top: 4rem;
-}
-.team-content img{
-	width: 100px;
-	height: auto;
-	border-radius: 15px;
-	margin-bottom: 15px;
-	padding: 10px;
-}
-.center h1{
-	color: #fff;
-	font-size: 4rem;
-	text-align: center;
-}
-	/* hanggang dito yan*/
-	/* tapos itong nasa baba yung contents ng mga box, yung pics, roles and etc.*/
-.box{
-	padding: 10px;
-	background: #1b1229;
-	border-radius: 15px;
-	transition: all .38s ease;
-}
-.box h3{
-	font-size: 23px;
-	font-weight: 600;
-	color: #fff;
-	margin-bottom: 8px;
-}
-.box h5{
-	font-size: 15px;
-	font-weight: 600;
-	color: #b7b4bb;
-	margin-bottom: 15px;
-	letter-spacing: 2px;
-}
-.icons i{
-	display: inline-block;
-	color: #fff;
-	font-size: 20px;
-	margin: 0 8px;
-	transition: all .38s ease;
-}
-.icons i:hover{
-	transform: scale(1.2);
-}
-.box:hover{
-	transform: translateY(-10px);
-	cursor: pointer;
-}
-/* hanggang dito yan */
 
-@media(max-width: 1240px){
-	.team{
-		width: 100%;
-		height: auto;
-		padding: 90px 2%;
-	}
-	.center h1{
-		font-size: 3.2rem;
-	}
+.center {
+  text-align: center;
+  margin-bottom: 1.4rem;
+}
+
+.center h1 {
+  font-size: clamp(2rem, 4.5vw, 3.4rem);
+}
+
+.center p {
+  color: #b8c4e3;
+  margin-top: 0.5rem;
+}
+
+.team-content {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.box {
+  padding: 1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(170, 197, 255, 0.2);
+  background: rgba(13, 22, 43, 0.82);
+  text-align: center;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.box:hover {
+  transform: translateY(-4px);
+  border-color: rgba(93, 242, 197, 0.56);
+}
+
+.box img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 0.85rem;
+}
+
+.box h3 {
+  font-size: 1.15rem;
+}
+
+.box h5 {
+  font-size: 0.95rem;
+  color: #b8c4e3;
+  margin: 0.25rem 0 0.8rem;
+}
+
+.icons i {
+  color: #ebf4ff;
+  font-size: 1.25rem;
+  margin: 0 0.35rem;
+  transition: transform 0.22s ease;
+}
+
+.icons i:hover {
+  transform: scale(1.15);
+}
+
+@media (max-width: 900px) {
+  .team-content {
+    grid-template-columns: 1fr;
+  }
 }
