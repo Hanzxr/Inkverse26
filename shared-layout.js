@@ -129,6 +129,13 @@
     }
   }
 
+  // Only enable the page-fill flex layout on pages that have main or catalog-wrap.
+  // This prevents novel listing pages (which rely on different layout rules)
+  // from being affected by a global body flex container.
+  if (document.querySelector("main") || document.querySelector(".catalog-wrap")) {
+    document.body.classList.add("iv-shell-fill");
+  }
+
   if (footerHost) {
     footerHost.innerHTML = `
       <footer class="iv-shell-footer">

@@ -1,5 +1,25 @@
 @import url("https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&display=swap");
 
+/* Make pages full-height and allow the main content to grow so the footer sits at the
+   bottom when content is short. This prevents the footer from "levitating." */
+html, body {
+  height: 100%;
+}
+
+/* Apply flex page-fill only when the page needs it. JS will add `iv-shell-fill`
+   to `body` on pages that include a `main` or `.catalog-wrap` so novel list
+   pages are not affected. */
+body.iv-shell-fill {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+body.iv-shell-fill main,
+body.iv-shell-fill .catalog-wrap {
+  flex: 1 0 auto;
+}
+
 #inkverse-nav {
   position: relative;
   z-index: 5000;
